@@ -1,0 +1,14 @@
+('Total Revenue', '261,802,000', '245,122,000', '211,915,000', '198,270,000', '168,088,000')
+         327569 function calls (327195 primitive calls) in 0.666 seconds
+
+   Ordered by: cumulative time
+   List reduced from 714 to 5 due to restriction <5>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.666    0.666 profile:0(main())
+      4/1    0.000    0.000    0.666    0.666 :0(exec)
+        1    0.000    0.000    0.666    0.666 <string>:1(<module>)
+        1    0.000    0.000    0.666    0.666 /mnt/d/maxim/school-21/Osnova/DataScience/DS_Bootcamp.Day03-1/src/ex04/./financial_enganced.py:9(main)
+        1    0.000    0.000    0.583    0.583 /mnt/d/maxim/school-21/Osnova/DataScience/DS_Bootcamp.Day03-1/src/ex02/venv/lib/python3.10/site-packages/bs4/__init__.py:209(__init__)
+
+

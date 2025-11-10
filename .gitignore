@@ -1,0 +1,11 @@
+*/*/.vscode
+*/*/.git
+
+*/*/*/*/*/.venv
+*/*/*/*/*/venv
+*/*/*/*/.venv
+*/*/*/*/venv
+*/*/*/.venv
+*/*/*/venv
+*/*/.venv
+*/*/venv
